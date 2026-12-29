@@ -1,0 +1,71 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNKAW9LxdgkjC+ynC+tOQbY",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/prithickbt25-ux/BIT-OPEN-HIRING-CHALLENGE-ZOHO/blob/main/Zoho%20cloud%20based%20application%20.\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "dnOMslFc9Jy_"
+      },
+      "outputs": [],
+      "source": [
+        "student_name = input(\"Enter student name: \")\n",
+        "\n",
+        "mark1 = int(input(\"Enter subject 1 marks: \"))\n",
+        "mark2 = int(input(\"Enter subject 2 marks: \"))\n",
+        "mark3 = int(input(\"Enter subject 3 marks: \"))\n",
+        "\n",
+        "total = mark1 + mark2 + mark3\n",
+        "average = total / 3\n",
+        "\n",
+        "if average >= 90:\n",
+        "    grade = \"A+\"\n",
+        "elif average >= 75:\n",
+        "    grade = \"A\"\n",
+        "elif average >= 60:\n",
+        "    grade = \"B\"\n",
+        "else:\n",
+        "    grade = \"C\"\n",
+        "\n",
+        "print(\"Student Name:\", student_name)\n",
+        "print(\"Total Marks:\", total)\n",
+        "print(\"Average:\", round(average, 2))\n",
+        "print(\"Grade:\", grade)\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "wnC260M4-NQ9"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
